@@ -523,11 +523,6 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 .j-top .hd{margin-bottom:0}.j-v{margin-top:clamp(52px,6vw,88px);padding-bottom:clamp(64px,7vw,104px)}.j-v .h56{max-width:none}.j-v .lede{max-width:38em}
 .j-o{margin-top:clamp(32px,3.6vw,52px);padding:clamp(20px,3vw,44px);border-radius:28px;background:var(--soft)}.j-o svg{display:block;width:100%;max-width:1040px;height:auto;margin:0 auto;font-family:inherit}.j-o .tl{display:none}
 .j-u .hx{font-size:clamp(34px,4.9vw,70px);line-height:1.14}.j-u .lede{max-width:40em}
-.j-z{margin:clamp(36px,4vw,56px) 0 0;padding:clamp(22px,2.6vw,36px);border-radius:28px;background:#fff}.j-z figcaption{font-size:18px;line-height:1.45;font-weight:600}
-.zb{position:relative;padding-top:58px}.zs{display:grid;grid-template-columns:var(--c);gap:3px}.zs i{font-style:normal;height:48px;display:flex;align-items:center;padding-left:16px;font-size:18px;font-variant-numeric:tabular-nums;border-radius:4px}.zs i:first-child{border-radius:12px 4px 4px 12px}.zs i:last-child{border-radius:4px 12px 12px 4px}.zs b{font-weight:600}
-.zs .z0{background:#c7c7cc}.zs .z1{background:var(--chip)}.zs .z2{background:#b5d6f8}
-.zm{position:absolute;top:22px;height:88px;border-left:2.5px solid var(--ink);z-index:1}.zm span{position:absolute;left:-2px;top:-8px;padding-left:12px;font-size:16px;line-height:1.3;font-weight:600;white-space:nowrap}
-.j-z ul{display:grid;grid-template-columns:var(--c);gap:3px;margin-top:20px}.j-z li{padding-right:22px;min-width:0}.j-z li b{display:block;font-size:17px;line-height:1.4;font-weight:600}.j-z li b small{display:none}.j-z li span{display:block;font-size:16px;line-height:1.55;color:var(--ink2);margin-top:4px;max-width:26em;text-wrap:pretty}
 .j-l{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;font-size:16px;color:var(--ink2);margin-bottom:clamp(20px,2vw,30px)}.j-l ul{display:flex;flex-wrap:wrap;gap:10px 28px}.j-l li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .j{border-top:1px solid var(--line);padding:clamp(40px,4.4vw,64px) 0 clamp(48px,5.4vw,80px)}.j:last-child{padding-bottom:0}
 .j header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(14px,1.6vw,24px);align-items:baseline}.j-i{font-size:clamp(28px,3vw,44px);line-height:1.2;font-weight:600;color:#86868b;font-variant-numeric:tabular-nums}.j h2{font-size:clamp(28px,3vw,44px);line-height:1.2;font-weight:600;letter-spacing:-.014em;text-wrap:balance}
@@ -548,10 +543,10 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
  .j-g,.j-k{grid-template-columns:minmax(0,1fr)}.j-g.pair{display:block}.j-o{padding:18px 14px;margin-left:calc(-1*var(--gut) + 8px);margin-right:calc(-1*var(--gut) + 8px)}.j-o .wd{display:none}.j-o .tl{display:block;max-width:420px}
  .j-p{height:auto;min-height:28px;padding:3px 12px}
  .j-v .h56{font-size:min(7.1vw,46px)}
- .zs b{display:none}.zm span{font-size:15px}.j-z ul{grid-template-columns:minmax(0,1fr);gap:16px}.j-z li{position:relative;padding:0 0 0 28px}.j-z li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:4px;background:#c7c7cc}.j-z li.z1::before{background:var(--chip)}.j-z li.z2::before{background:#b5d6f8}.j-z li b small{display:inline;margin-left:8px;font-size:15px;font-weight:400;color:var(--ink2)}
  .j-x li{grid-template-columns:minmax(0,1fr)}
 }
-@media (forced-colors:active){.j-b i.y,.zs i,.j-e .cr .ct i{forced-color-adjust:none}}
+@media (forced-colors:active){.j-b i.y,.j-e .cr .ct i{forced-color-adjust:none}}
+.j-ue{margin-top:clamp(32px,3.6vw,48px)}.j-ue .j-e{background:#fff}
 </style>
 </head>
 <body>
@@ -570,7 +565,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>运动时间 = 控制步数 × 0.05 秒，失败的也计入，再除以成功次数。</li><li>95% 区间按原始任务配置整组重抽，p 值按整组翻转符号计算。两个主要比较的 p 值用 Holm 方法校正：关闭跟踪 p < 0.001，关闭场景突变检测 p = 0.25。其余是次要比较，没有校正。</li><li>全部启用与只启用跟踪的比较不在事先的计划里，是看到结果以后补充的：两者都成功 169 次，只有全部启用成功 23 次，只有只启用跟踪成功 9 次，p = 0.16。</li><li>全部关闭四种修正，与不带 PyRUA-Duplex 的原版程序，成功次数相同：只定位一次时都是 16/440，会重试时都是 135/220。</li><li>人手误报的原因是木桌面落在肤色范围内，物体移走后露出桌面就会触发。我们已经改成只认离相机更近的像素，但仿真里没有真的人手可以验证，所以默认关闭。</li><li>有 8 个任务配置，机械臂一次也没有移动：碗在柜子上层，程序的四种抓取姿态都够不着。会重试的 220 个里也有 4 个这样的配置。它们在每种设置里都按失败计入，去掉以后结论不变。</li><li>没有参与实验的 agent 独立重算过成功次数，全部一致。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>harness：连接大模型和机器人的程序，负责感知、控制动作、处理中断。</span><span>token：模型读入和输出文字的单位，输出得越多，推理越久。</span><span>任务配置：一次测试的条件：哪个任务、物体和机械臂从哪里开始、途中发生什么。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-29</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-30</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};

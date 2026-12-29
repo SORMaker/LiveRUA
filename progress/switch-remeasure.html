@@ -523,11 +523,6 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 .j-top .hd{margin-bottom:0}.j-v{margin-top:clamp(52px,6vw,88px);padding-bottom:clamp(64px,7vw,104px)}.j-v .h56{max-width:none}.j-v .lede{max-width:38em}
 .j-o{margin-top:clamp(32px,3.6vw,52px);padding:clamp(20px,3vw,44px);border-radius:28px;background:var(--soft)}.j-o svg{display:block;width:100%;max-width:1040px;height:auto;margin:0 auto;font-family:inherit}.j-o .tl{display:none}
 .j-u .hx{font-size:clamp(34px,4.9vw,70px);line-height:1.14}.j-u .lede{max-width:40em}
-.j-z{margin:clamp(36px,4vw,56px) 0 0;padding:clamp(22px,2.6vw,36px);border-radius:28px;background:#fff}.j-z figcaption{font-size:18px;line-height:1.45;font-weight:600}
-.zb{position:relative;padding-top:58px}.zs{display:grid;grid-template-columns:var(--c);gap:3px}.zs i{font-style:normal;height:48px;display:flex;align-items:center;padding-left:16px;font-size:18px;font-variant-numeric:tabular-nums;border-radius:4px}.zs i:first-child{border-radius:12px 4px 4px 12px}.zs i:last-child{border-radius:4px 12px 12px 4px}.zs b{font-weight:600}
-.zs .z0{background:#c7c7cc}.zs .z1{background:var(--chip)}.zs .z2{background:#b5d6f8}
-.zm{position:absolute;top:22px;height:88px;border-left:2.5px solid var(--ink);z-index:1}.zm span{position:absolute;left:-2px;top:-8px;padding-left:12px;font-size:16px;line-height:1.3;font-weight:600;white-space:nowrap}
-.j-z ul{display:grid;grid-template-columns:var(--c);gap:3px;margin-top:20px}.j-z li{padding-right:22px;min-width:0}.j-z li b{display:block;font-size:17px;line-height:1.4;font-weight:600}.j-z li b small{display:none}.j-z li span{display:block;font-size:16px;line-height:1.55;color:var(--ink2);margin-top:4px;max-width:26em;text-wrap:pretty}
 .j-l{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;font-size:16px;color:var(--ink2);margin-bottom:clamp(20px,2vw,30px)}.j-l ul{display:flex;flex-wrap:wrap;gap:10px 28px}.j-l li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .j{border-top:1px solid var(--line);padding:clamp(40px,4.4vw,64px) 0 clamp(48px,5.4vw,80px)}.j:last-child{padding-bottom:0}
 .j header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(14px,1.6vw,24px);align-items:baseline}.j-i{font-size:clamp(28px,3vw,44px);line-height:1.2;font-weight:600;color:#86868b;font-variant-numeric:tabular-nums}.j h2{font-size:clamp(28px,3vw,44px);line-height:1.2;font-weight:600;letter-spacing:-.014em;text-wrap:balance}
@@ -548,10 +543,10 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
  .j-g,.j-k{grid-template-columns:minmax(0,1fr)}.j-g.pair{display:block}.j-o{padding:18px 14px;margin-left:calc(-1*var(--gut) + 8px);margin-right:calc(-1*var(--gut) + 8px)}.j-o .wd{display:none}.j-o .tl{display:block;max-width:420px}
  .j-p{height:auto;min-height:28px;padding:3px 12px}
  .j-v .h56{font-size:min(7.1vw,46px)}
- .zs b{display:none}.zm span{font-size:15px}.j-z ul{grid-template-columns:minmax(0,1fr);gap:16px}.j-z li{position:relative;padding:0 0 0 28px}.j-z li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:4px;background:#c7c7cc}.j-z li.z1::before{background:var(--chip)}.j-z li.z2::before{background:#b5d6f8}.j-z li b small{display:inline;margin-left:8px;font-size:15px;font-weight:400;color:var(--ink2)}
  .j-x li{grid-template-columns:minmax(0,1fr)}
 }
-@media (forced-colors:active){.j-b i.y,.zs i,.j-e .cr .ct i{forced-color-adjust:none}}
+@media (forced-colors:active){.j-b i.y,.j-e .cr .ct i{forced-color-adjust:none}}
+.j-ue{margin-top:clamp(32px,3.6vw,48px)}.j-ue .j-e{background:#fff}
 </style>
 </head>
 <body>
@@ -565,7 +560,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>每成功一次所需时间 = 所有 episode 的总时间（失败的也算）÷ 成功次数。时间包括模型推理和机械臂运动（控制步数 × 0.05 秒），不含渲染和写日志；更换任务的 episode 从用户提出新任务开始计时。</li><li>测试时每张显卡同时运行多个仿真任务，推理要排队。图中的推理时间按生成的 token 数和一张显卡只运行一个任务时的速度（每秒 119.2 个 token）折算，是估计值。直接用实测时间计算为 815 秒和 1,623 秒。95% 区间按任务配置整组重抽 10,000 次得到。</li><li>同时还测了执行途中目标物体被移动的情况，成功 54/114，属于“物体被移动了，怎么跟上？”这个问题。</li><li>更换任务的 120 个 episode 里，有 1 个在更换任务之前就因为模型输出无法解析而结束，没有收到新任务（119/120 收到），按失败计算。</li><li>论文的数字取自它的表 3：27B 每项 120 个 episode，9B 每项 40 个。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>控制步：给机械臂发一次指令的时间，0.05 秒。</span><span>token：模型读入和输出文字的单位，输出得越多，推理越久。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-29</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-30</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
