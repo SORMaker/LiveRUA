@@ -11,6 +11,7 @@ LiveRUA 是一个机器人 agent 研究项目，让机器人边执行动作边�
 | [首页](https://sormaker.github.io/LiveRUA/) | 拖动杯子，对比两种抓取方式 |
 | [系统结构](https://sormaker.github.io/LiveRUA/system.html) | 机器人 agent 由哪些部分组成 |
 | [项目进展](https://sormaker.github.io/LiveRUA/progress.html) | 每项实验的原因、做法、结果和仿真视频 |
+| [我们的判断](https://sormaker.github.io/LiveRUA/thinking.html) | 相信什么，凭什么，有多大把握，以及每天的记录 |
 | [复现与验证](https://sormaker.github.io/LiveRUA/verify.html) | 哪些论文的结果由我们重新测过 |
 
 想在本地看，克隆以后在仓库目录里运行下面的命令，再打开 <http://localhost:8000>：
