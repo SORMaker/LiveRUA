@@ -343,6 +343,8 @@ html{--arw:#a1a1a6}
 .ml .mk{display:block;margin-bottom:12px}
 .ml b{display:block;font-size:clamp(16px,1.35vw,19px);line-height:1.25;font-weight:600;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--blue)}
 @media (min-width:861px){.ml li:first-child:nth-last-child(n+7) b,.ml li:first-child:nth-last-child(n+7)~li b{font-size:15.5px;letter-spacing:-.025em;text-wrap:balance}.ml li:first-child:nth-last-child(n+7) a,.ml li:first-child:nth-last-child(n+7)~li a{padding-right:4px}}
+/* 一行 11 项以上：字小一号，“TurboRUA”才放得下 */
+@media (min-width:861px){.ml li:first-child:nth-last-child(n+11) a,.ml li:first-child:nth-last-child(n+11)~li a{padding-left:5px;padding-right:1px}.ml li:first-child:nth-last-child(n+11) .n,.ml li:first-child:nth-last-child(n+11)~li .n{font-size:12.5px;letter-spacing:-.03em;overflow-wrap:anywhere}.ml li:first-child:nth-last-child(n+11) b,.ml li:first-child:nth-last-child(n+11)~li b{font-size:14px}.ml li:first-child:nth-last-child(n+11) small,.ml li:first-child:nth-last-child(n+11)~li small{font-size:12px}}
 .ml .doing b,.ml .wait b,.ml .plan b{font-size:15px;color:var(--ink2);font-weight:400;letter-spacing:0}
 .ml .n{display:block;font-size:14px;line-height:1.4;font-weight:600;text-wrap:pretty;transition:color .2s;margin-bottom:5px}.ml small{display:block;font-size:13px;line-height:1.4;color:var(--ink2);margin-top:2px;text-wrap:pretty}
 .ml li.cur a{background:var(--soft)}
@@ -388,6 +390,7 @@ html{--arw:#a1a1a6}
 .bd .fk li{font-size:14px;line-height:1.5;max-width:none}.bd .fs:not(.main) .now{font-size:14px}
 .bd ul:not(.lg):not(.fk){display:grid;gap:10px}.bd ul:not(.lg):not(.fk) li{position:relative;padding-left:20px}.bd ul:not(.lg):not(.fk) li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:#a1a1a6}
 .bd .cnote,.bd .p-note{font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.arm3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:clamp(20px,2.6vw,34px);border-radius:24px;background:var(--soft)}.arm3 b,.arm3 span{display:block}.arm3 b{font-size:17px}.arm3 span{font-size:15px;color:var(--ink2);line-height:1.5;margin:4px 0 10px;min-height:3em}.arm3 svg{display:block;width:100%;height:auto;font-family:inherit}@media (max-width:760px){.arm3{grid-template-columns:minmax(0,1fr);gap:26px}.arm3 span{min-height:0}}
 .svgbox{padding:clamp(20px,2.6vw,34px);border-radius:24px;background:var(--soft)}.svgbox svg{display:block;width:100%;height:auto;font-family:inherit}
 .bd>.svgbox:not(:first-child),.bd .chart,.bd .tb{margin-top:26px}.bd .svgbox+*,.bd .chart+*,.bd .tb+*{margin-top:26px}.fd>.film{margin-top:22px}.fd>.film h2.ftt{font-size:16px;font-weight:400;color:var(--ink2);margin-bottom:12px}.fd>.film+*{margin-top:clamp(36px,3.6vw,52px)}
 .fd>*+*{margin-top:18px}.fd>p:has(+.chart),.fd>p:has(+.tb),.fd>p:has(+.svgbox),.fd>p:has(+.film),.fd>p:has(+.asks){font-size:clamp(20px,1.6vw,23px);line-height:1.45;font-weight:600;letter-spacing:-.005em;max-width:32em}.fd>.chart+p,.fd>.tb+p,.fd>.svgbox+p,.fd>.asks+p,.fd>p+p:has(+.chart),.fd>p+p:has(+.tb){margin-top:clamp(44px,4.4vw,64px)}
