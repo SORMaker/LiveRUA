@@ -568,7 +568,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>每成功一次所需时间 = 所有 episode 的总时间（失败的也算）÷ 成功次数。时间包括模型推理和机械臂运动（控制步数 × 0.05 秒），不含渲染和写日志；更换任务的 episode 从用户提出新任务开始计时。这里用实测推理时间，只统计随机时刻更换的 episode。所用服务器的生成速度比其他实验慢一成左右，秒数不能和其他实验比较。95% 区间按任务配置整组重抽 10,000 次得到。</li><li>取消本身很快：从用户更换任务到确认推理已停止，中位数 0.05 秒。</li><li>“抓起原来的物体从 13 次降到 0 次”是看过结果以后才拆开统计的（p = 0.002）。</li><li>另一个程序从原始日志独立重算，624 个 episode 逐个一致。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>harness：连接大模型和机器人的程序，负责感知、控制动作、处理中断。</span><span>token：模型读入和输出文字的单位，输出得越多，推理越久。</span><span>任务配置：一次测试的条件：哪个任务、物体和机械臂从哪里开始、途中发生什么。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-30</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-31</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};

@@ -568,7 +568,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>验证第一次运行时，有 16 个状态因为重放脚本出错没有执行，补跑了一次；补跑以前没有看比较的结果。上面的数是合起来的，只看第一次执行的 221 个，结论相同。</li><li>除了查手里的东西那一项，上面的数都是先放下东西、再退回的做法，两个模型比较时用的也是它。不放下就退回的做法，在 178 个状态上也走了一遍：停在半路的 45 个，救回 42 个；原来能退到位的 126 个没有变差。</li><li>3、5、8 厘米都救回 16 个里的 10 个，照事先写定的次序选了 5 厘米，不能说 5 厘米最好。</li><li>一次都没有出现，不等于不会发生：按 55 个和 38 个算，概率的 95% 上限是 5.3% 和 7.6%；只算推的时候真夹着东西的 33 个，是 8.7%。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>harness：连接大模型和机器人的程序，负责感知、控制动作、处理中断。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-30</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-31</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};

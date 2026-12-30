@@ -571,7 +571,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>判断“到了”主要靠一条规则：两根手指正中间有 10 个以上目标点，就算不到 0.5 厘米。关掉它，真的到了时说到了的从 96.2% 降到 63.7%；说到了其实没到的，合计从 23.9% 降到 9.8%。</li><li>趋势是和 12 个控制步（0.6 秒）以前比，距离变化超过 0.5 厘米才算更近或更远。</li><li>夹爪宽度只能在合拢结束以后用：手指正在合拢、还没夹住的 817 帧里，97.6% 会误判为夹住。</li><li>“打开中间抽屉”这个任务最近只到 7.4 厘米，不在最后 5 厘米的帧里，所以是 39 个任务、390 个 episode。</li><li>这是第二次采集的数据。第一次把仿真的显示标记画进了分割图，指尖附近的目标像素缺失；修好以后，400 个 episode 全部重新采集。</li><li>没有参与实验的 agent 从原始数据独立重算过，数字一致。这项实验不执行任务，所以没有成功率和平均每成功一次所需时间。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>控制步：给机械臂发一次指令的时间，0.05 秒。</span><span>harness：连接大模型和机器人的程序，负责感知、控制动作、处理中断。</span><span>token：模型读入和输出文字的单位，输出得越多，推理越久。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-30</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-31</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
