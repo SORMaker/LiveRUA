@@ -290,6 +290,10 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 @media (max-width:760px){.sw .r{grid-template-columns:1fr auto}}
 .nav .ns{display:none}
 @media (max-width:480px){.nav .nl{display:none}.nav .ns{display:inline}.nav{gap:6px}.nav a.b{padding:0 11px}}
+/* 2027-01-03: slow planner, fast network */
+.sf{padding:clamp(20px,3vw,44px);border-radius:28px;background:var(--soft)}.sf svg{display:block;width:100%;max-width:1040px;height:auto;margin:0 auto;font-family:inherit}.sf .tl{display:none}.sf+p{margin-top:20px;font-size:16px;line-height:1.6;color:var(--ink2);max-width:46em}
+@media (max-width:760px){.sf{padding:22px 14px}.sf .wd{display:none}.sf .tl{display:block;max-width:420px}}
+article.d>.sf{margin-top:clamp(24px,2.6vw,38px)}#doing .sf{margin-top:clamp(28px,3.4vw,48px)}#doing .ctr{margin-top:28px}
 /* 横条图和“依据”卡片：项目进展、我们的判断、复现与验证三处共用，排在 pages.css 前面 */
 .chart{margin:0}.chart figcaption{font-size:18px;line-height:1.45;font-weight:600;margin-bottom:16px;text-wrap:pretty}
 .cr{display:grid;grid-template-columns:minmax(0,252px) minmax(0,1fr) 124px;gap:4px 18px;align-items:center;min-height:52px;padding:6px 10px;margin:0 -10px;border-radius:12px;transition:background .15s}.cr:hover,.dg:hover{background:rgba(0,0,0,.04)}
@@ -306,6 +310,8 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 .j-e .chart figcaption,.j-e h4{margin:0 0 12px;font-size:19px;line-height:1.4;font-weight:600;text-wrap:pretty}.j-e .cr{grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;min-height:0;padding:8px 10px}.j-e .cr .cn{font-weight:400}.j-e .cr .cn small{display:inline-block;margin-left:8px;white-space:nowrap}.j-e .cr .ct{grid-column:1/-1;grid-row:2;height:18px}.j-e .cr .cv{font-size:21px}.j-e.au .cr .ct i{background:#8e8e93}
 .j-t{font-size:15px;line-height:1.6;color:#5f5f64;margin-top:14px;text-wrap:pretty}.j-t a{color:var(--blue)}
 @media (min-width:761px){.j-g.n1 .cr{grid-template-columns:minmax(0,300px) minmax(0,1fr) 92px;gap:4px 18px}.j-g.n1 .cr .cn small{display:block;margin:0}.j-g.n1 .cr .ct{grid-column:auto;grid-row:auto}.j-g.n1 .cr .cv{text-align:right}}
+.cr .ct u{position:absolute;top:-20px;bottom:-20px;width:0;border-left:2px dashed var(--ink);opacity:.55;text-decoration:none}
+@media (max-width:760px){.cr .ct u{top:-5px;bottom:-5px}}
 /* 项目进展：总览页、详情页、视频播放器、图表 */
 html{--arw:#a1a1a6}
 .nav{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;width:min(1440px,100%);padding:0 var(--gut);border-radius:0}.nav::before{content:"";position:absolute;z-index:-1;left:50%;top:-8px;bottom:-6px;width:100vw;transform:translateX(-50%);background:#fff;border-bottom:1px solid var(--line)}
@@ -563,7 +569,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>约 22 秒和 0.05 秒来自“更换任务时的推理中断方式”：218 次更换任务，都立即取消正在进行的推理。等推理结束再处理新任务，中位数约 29 秒。</li><li>推理长度包括最后约 60 个 token 的动作部分。全零动作指让机械臂保持不动的动作，不算开始执行新任务。</li><li>核对时也让机械臂随机移动 35 个控制步后回到初始位姿。差 2 厘米以上算没有回到：从低处出发 17/164，从低处合上夹爪后出发 18/164，从高处出发 9/164。这是随机移动，不等于模型的动作。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>控制步：给机械臂发一次指令的时间，0.05 秒。</span><span>harness：连接大模型和机器人的程序，负责感知、控制动作、处理中断。</span><span>token：模型读入和输出文字的单位，输出得越多，推理越久。</span><span>任务配置：一次测试的条件：哪个任务、物体和机械臂从哪里开始、途中发生什么。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-31</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2027-01-03</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};

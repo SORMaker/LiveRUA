@@ -290,6 +290,10 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 @media (max-width:760px){.sw .r{grid-template-columns:1fr auto}}
 .nav .ns{display:none}
 @media (max-width:480px){.nav .nl{display:none}.nav .ns{display:inline}.nav{gap:6px}.nav a.b{padding:0 11px}}
+/* 2027-01-03: slow planner, fast network */
+.sf{padding:clamp(20px,3vw,44px);border-radius:28px;background:var(--soft)}.sf svg{display:block;width:100%;max-width:1040px;height:auto;margin:0 auto;font-family:inherit}.sf .tl{display:none}.sf+p{margin-top:20px;font-size:16px;line-height:1.6;color:var(--ink2);max-width:46em}
+@media (max-width:760px){.sf{padding:22px 14px}.sf .wd{display:none}.sf .tl{display:block;max-width:420px}}
+article.d>.sf{margin-top:clamp(24px,2.6vw,38px)}#doing .sf{margin-top:clamp(28px,3.4vw,48px)}#doing .ctr{margin-top:28px}
 /* 横条图和“依据”卡片：项目进展、我们的判断、复现与验证三处共用，排在 pages.css 前面 */
 .chart{margin:0}.chart figcaption{font-size:18px;line-height:1.45;font-weight:600;margin-bottom:16px;text-wrap:pretty}
 .cr{display:grid;grid-template-columns:minmax(0,252px) minmax(0,1fr) 124px;gap:4px 18px;align-items:center;min-height:52px;padding:6px 10px;margin:0 -10px;border-radius:12px;transition:background .15s}.cr:hover,.dg:hover{background:rgba(0,0,0,.04)}
@@ -306,6 +310,8 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 .j-e .chart figcaption,.j-e h4{margin:0 0 12px;font-size:19px;line-height:1.4;font-weight:600;text-wrap:pretty}.j-e .cr{grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;min-height:0;padding:8px 10px}.j-e .cr .cn{font-weight:400}.j-e .cr .cn small{display:inline-block;margin-left:8px;white-space:nowrap}.j-e .cr .ct{grid-column:1/-1;grid-row:2;height:18px}.j-e .cr .cv{font-size:21px}.j-e.au .cr .ct i{background:#8e8e93}
 .j-t{font-size:15px;line-height:1.6;color:#5f5f64;margin-top:14px;text-wrap:pretty}.j-t a{color:var(--blue)}
 @media (min-width:761px){.j-g.n1 .cr{grid-template-columns:minmax(0,300px) minmax(0,1fr) 92px;gap:4px 18px}.j-g.n1 .cr .cn small{display:block;margin:0}.j-g.n1 .cr .ct{grid-column:auto;grid-row:auto}.j-g.n1 .cr .cv{text-align:right}}
+.cr .ct u{position:absolute;top:-20px;bottom:-20px;width:0;border-left:2px dashed var(--ink);opacity:.55;text-decoration:none}
+@media (max-width:760px){.cr .ct u{top:-5px;bottom:-5px}}
 /* 项目进展：总览页、详情页、视频播放器、图表 */
 html{--arw:#a1a1a6}
 .nav{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;width:min(1440px,100%);padding:0 var(--gut);border-radius:0}.nav::before{content:"";position:absolute;z-index:-1;left:50%;top:-8px;bottom:-6px;width:100vw;transform:translateX(-50%);background:#fff;border-bottom:1px solid var(--line)}
@@ -568,7 +574,7 @@ html{--th:repeating-linear-gradient(135deg,#c7c7cc 0 2px,#f0f0f3 2px 6px)}
 <footer class="band" style="border-top:1px solid var(--line)"><div class="wrap notes" id="sec-notes"><ol><li>每成功一次所需时间 = 所有 episode 的总时间（失败的也算）÷ 成功次数。时间包括模型推理和机械臂运动（控制步数 × 0.05 秒），不含渲染和写日志；更换任务的 episode 从用户提出新任务开始计时。</li><li>测试时每张显卡同时运行多个仿真任务，推理要排队。图中的推理时间按生成的 token 数和一张显卡只运行一个任务时的速度（每秒 119.2 个 token）折算，是估计值。直接用实测时间计算为 2,153、1,290 和 1,409 秒，先回到初始位姿是直接开始的 0.60 倍（0.48 到 0.74）。这个指标是评测途中、计算结果之前加进方案的。95% 区间按任务配置整组重抽 10,000 次得到。p 值来自按任务配置成组的置换检验。</li><li>初始状态和对照实验相同，而这个想法正是从对照实验来的，所以“直接开始”重新运行了一遍，没有沿用旧数据。直接开始的 280 个 episode 里，有 1 个在更换任务之前就因为模型输出无法解析而结束，没有收到新任务（279/280 收到），按失败计算。</li><li>这次的程序在回去的途中停住就结束，不会绕开。后来的改法见<a href="return.html">退回时停在半路，先往前推再收</a>。</li><li>用更严的判定（还要满足 LIBERO 自带的条件），成功次数是 108、140 和 165，保留对话历史时的提高同样是 11.4 个百分点。</li><li>没有回到位时（差 2 厘米以上），告诉模型的那句话会改为“机械臂在途中停下，没有回到初始位姿”。</li></ol><p class="tm"><b>用词</b><span>episode：机器人从头到尾做一次任务。</span><span>控制步：给机械臂发一次指令的时间，0.05 秒。</span><span>harness：连接大模型和机器人的程序，负责感知、控制动作、处理中断。</span><span>token：模型读入和输出文字的单位，输出得越多，推理越久。</span></p>
 
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2026-12-31</span></div></div></footer>
+<div class="foot"><a href="../index.html">首页</a><a href="../system.html">系统结构</a><a href="../progress.html">项目进展</a><a href="../thinking.html">我们的判断</a><a href="../verify.html">复现与验证</a><span style="margin-left:auto">LiveRUA，2027-01-03</span></div></div></footer>
 <script>(function(){
 'use strict';
 var mq=matchMedia('(prefers-reduced-motion: reduce)'),all=function(q,r){return[].slice.call((r||document).querySelectorAll(q))},el=function(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};

@@ -290,6 +290,10 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 @media (max-width:760px){.sw .r{grid-template-columns:1fr auto}}
 .nav .ns{display:none}
 @media (max-width:480px){.nav .nl{display:none}.nav .ns{display:inline}.nav{gap:6px}.nav a.b{padding:0 11px}}
+/* 2027-01-03: slow planner, fast network */
+.sf{padding:clamp(20px,3vw,44px);border-radius:28px;background:var(--soft)}.sf svg{display:block;width:100%;max-width:1040px;height:auto;margin:0 auto;font-family:inherit}.sf .tl{display:none}.sf+p{margin-top:20px;font-size:16px;line-height:1.6;color:var(--ink2);max-width:46em}
+@media (max-width:760px){.sf{padding:22px 14px}.sf .wd{display:none}.sf .tl{display:block;max-width:420px}}
+article.d>.sf{margin-top:clamp(24px,2.6vw,38px)}#doing .sf{margin-top:clamp(28px,3.4vw,48px)}#doing .ctr{margin-top:28px}
 /* 横条图和“依据”卡片：项目进展、我们的判断、复现与验证三处共用，排在 pages.css 前面 */
 .chart{margin:0}.chart figcaption{font-size:18px;line-height:1.45;font-weight:600;margin-bottom:16px;text-wrap:pretty}
 .cr{display:grid;grid-template-columns:minmax(0,252px) minmax(0,1fr) 124px;gap:4px 18px;align-items:center;min-height:52px;padding:6px 10px;margin:0 -10px;border-radius:12px;transition:background .15s}.cr:hover,.dg:hover{background:rgba(0,0,0,.04)}
@@ -306,6 +310,8 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 .j-e .chart figcaption,.j-e h4{margin:0 0 12px;font-size:19px;line-height:1.4;font-weight:600;text-wrap:pretty}.j-e .cr{grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;min-height:0;padding:8px 10px}.j-e .cr .cn{font-weight:400}.j-e .cr .cn small{display:inline-block;margin-left:8px;white-space:nowrap}.j-e .cr .ct{grid-column:1/-1;grid-row:2;height:18px}.j-e .cr .cv{font-size:21px}.j-e.au .cr .ct i{background:#8e8e93}
 .j-t{font-size:15px;line-height:1.6;color:#5f5f64;margin-top:14px;text-wrap:pretty}.j-t a{color:var(--blue)}
 @media (min-width:761px){.j-g.n1 .cr{grid-template-columns:minmax(0,300px) minmax(0,1fr) 92px;gap:4px 18px}.j-g.n1 .cr .cn small{display:block;margin:0}.j-g.n1 .cr .ct{grid-column:auto;grid-row:auto}.j-g.n1 .cr .cv{text-align:right}}
+.cr .ct u{position:absolute;top:-20px;bottom:-20px;width:0;border-left:2px dashed var(--ink);opacity:.55;text-decoration:none}
+@media (max-width:760px){.cr .ct u{top:-5px;bottom:-5px}}
 #switch .j-g{margin-top:clamp(28px,3vw,44px)}#switch .zn a{color:var(--blue)}#switch .zn+.zn{margin-top:12px}@media (max-width:1100px){.j-g.n3{grid-template-columns:minmax(0,1fr)}}@media (max-width:760px){.j-p{height:auto;min-height:28px;padding:3px 12px}}</style>
 </head>
 <body>
@@ -330,7 +336,7 @@ dialog .x{position:absolute;right:20px;top:20px;width:40px;height:40px;border-ra
 <li id="n3">数字出自 <a href="https://huggingface.co/DAGroup-PKU/PyRUA-Lean-Coder-v0.1-4B">PyRUA-Lean 4B 的模型说明</a>：Qwen3.5-4B、Qwen3.5-27B 和后训练后的 Qwen3.5-4B，在 LIBERO-PRO、RoboTwin 2.0 和 RoboCasa365 上各测试 700 次。另外两张是示意图，不是数据。</li></ol>
 <p>机械臂的外形和关节数据来自 robosuite 里的 Franka Panda 模型（MIT 许可）。</p>
 <p>本项目和 LiveRUA 论文（<a href="https://arxiv.org/abs/2612.34811">arXiv 2612.34811</a>）同名，但不是同一个项目，这里也不是该论文的官方页面。</p>
-<div class="foot"><a href="index.html">首页</a><a href="system.html">系统结构</a><a href="progress.html">项目进展</a><a href="thinking.html">我们的判断</a><span style="margin-left:auto">LiveRUA，2026-12-31</span></div></div></footer>
+<div class="foot"><a href="index.html">首页</a><a href="system.html">系统结构</a><a href="progress.html">项目进展</a><a href="thinking.html">我们的判断</a><span style="margin-left:auto">LiveRUA，2027-01-03</span></div></div></footer>
 <script>/* Franka Panda, live in the page. Meshes and joint layout: robosuite's MuJoCo model (MIT). */
 var Arm3D=(function(){
 'use strict';
